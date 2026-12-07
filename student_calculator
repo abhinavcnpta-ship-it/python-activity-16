@@ -1,0 +1,17 @@
+x = int(input("Enter marks for  Mathematics : "))
+y = int(input("Enter marks for  Python : "))
+z = int(input("Enter marks for  Chemistry : "))
+
+total = x + y + z
+avg = total / 3
+
+if avg >= 80:
+    grade = "A"
+elif avg >= 60:
+    grade = "B"
+else:
+    grade = "C"
+
+print("Total Marks:", total)
+print("Average Marks:", avg)
+print("Grade:", grade)
